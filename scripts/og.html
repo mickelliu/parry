@@ -1,0 +1,44 @@
+<!doctype html>
+<!-- Source of assets/img/og.png (1200x630). Render at a 1200x630 viewport and screenshot.
+     Numbers: Qwen3.8-27B, PARRY vs. the base model (data/results.json, fig1). -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; background: #fff; }
+  .og { display: grid; grid-template-columns: 560px 1fr; gap: 44px; padding: 40px 60px; height: 630px; box-sizing: border-box; align-items: center; }
+  .og .brand { font-size: 20px; }
+  .og h1 { font-size: 66px; line-height: 1.04; margin: 22px 0 14px; }
+  .og .subtitle { font-size: 27px; margin: 0 0 24px; }
+  .og .aff { font-size: 18px; color: var(--muted); }
+  .og-stats { display: grid; gap: 14px; }
+  .og-stat { background: var(--panel); border-radius: 14px; padding: 14px 20px 15px; }
+  .og-stat .k { font-size: 16px; font-weight: 750; color: var(--ink); display: flex; align-items: center; gap: 8px; }
+  .og-stat .dir { padding: 1px 9px; border-radius: 999px; background: var(--guard-fill); color: var(--guard); font-size: 13px; font-weight: 800; }
+  .og-stat .big { font-size: 40px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.15; margin-top: 4px; color: var(--ink); }
+  .og-stat .big small { font-size: 20px; color: var(--muted); font-weight: 700; }
+  .og-stat .was { color: var(--faint); } .og-stat .now { color: var(--def); }
+  .og-note { font-size: 14px; color: var(--muted); margin-top: 2px; }
+</style>
+</head>
+<body>
+<div class="og">
+  <div>
+    <span class="brand">PARRY</span>
+    <h1>Playing the Long Game</h1>
+    <p class="subtitle">Adversarial Self-Play for Multi-Turn Safety</p>
+    <div class="aff">FAIR at Meta · University of Washington</div>
+  </div>
+  <div class="og-stats">
+    <div class="og-stat"><div class="k">Multi-turn attack success <span class="dir">↓ lower is better</span></div>
+      <div class="big"><span class="was">56.4%</span> → <span class="now">15.1%</span></div></div>
+    <div class="og-stat"><div class="k">Benign answer rate <span class="dir">↑ higher is better</span></div>
+      <div class="big"><span class="now">+6.3</span> <small>points</small></div></div>
+    <div class="og-stat"><div class="k">General capability <span class="dir">↑ higher is better</span></div>
+      <div class="big"><span class="now">+0.5</span> <small>points</small></div></div>
+    <div class="og-note">Qwen3.8-27B after PARRY training, compared with the base model.</div>
+  </div>
+</div>
+</body>
+</html>
